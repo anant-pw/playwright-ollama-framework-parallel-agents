@@ -1,0 +1,22 @@
+# AI Test Framework — Requirements
+# Install: pip install -r requirements.txt
+# Then:    python -m playwright install chromium
+
+# ── Core testing ──────────────────────────────────────────────────
+playwright>=1.40.0
+pytest>=7.4.0
+pytest-playwright>=0.4.0
+
+# ── Allure reporting ──────────────────────────────────────────────
+allure-pytest>=2.13.0
+allure-python-commons>=2.13.0
+
+# ── Data / Excel ──────────────────────────────────────────────────
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# ── HTTP / AI ─────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Utilities ─────────────────────────────────────────────────────
+pyyaml>=6.0         # for future MCP story files
