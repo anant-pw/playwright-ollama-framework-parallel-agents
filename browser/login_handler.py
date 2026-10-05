@@ -1,7 +1,7 @@
 # browser/login_handler.py
 #
 # PHASE 1 UPGRADE: Smart Login with Credentials
-# FIX: Added ID-based selectors — catches sites like myperfectresume.com
+# FIX: Added ID-based selectors
 #      that use type="text" with custom IDs instead of type="email"
 
 import allure
@@ -14,7 +14,7 @@ from config import CFG
 _EMAIL_SELECTORS = [
     # Type-based (standard)
     "input[type='email']:visible",
-    # ID-based (custom sites like myperfectresume.com)
+    # ID-based (custom sites)
     "input[id*='email']:visible",
     "input[id*='user']:visible",
     "input[id*='login']:visible",
@@ -29,7 +29,7 @@ _EMAIL_SELECTORS = [
     # Autocomplete
     "input[autocomplete='email']:visible",
     "input[autocomplete='username']:visible",
-    # Type text with email-like context (myperfectresume pattern)
+    # Type text with email-like context
     "input[type='text'][id*='email']:visible",
     "input[type='text'][placeholder*='email' i]:visible",
     "input[type='text'][placeholder*='username' i]:visible",

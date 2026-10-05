@@ -1,4 +1,6 @@
 # AI Autonomous Testing Framework
+
+> **Learning project.** A personal experiment in LLM-driven exploratory testing, not maintained. The latest version of this idea is [playwright-groq-framework](https://github.com/anant-pw/playwright-groq-framework).
 ### Phase 3 — Parallel Agents + Smart Crawling + Stealth Mode
 
 ---
